@@ -1,0 +1,251 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e7e7e7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 96%;
+    max-width: 1200px;
+    min-height: 640px;
+    display: flex;
+    background-color: white;
+}
+
+.left-section {
+    width: 46%;
+    background-color: white;
+    padding: 55px 8%;
+}
+
+.logo {
+    color: #4055ff;
+    font-size: 20px;
+    margin-bottom: 68px;
+}
+
+.login-content {
+    width: 100%;
+}
+
+.login-content h1 {
+    color: #4055ff;
+    font-size: 25px;
+    line-height: 1.55;
+    margin-bottom: 14px;
+}
+
+.welcome {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+
+.email-label {
+    display: block;
+    color: #a35ce8;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+.input-group {
+    border: 1px solid #d6d6d6;
+    padding: 10px 16px;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group label {
+    font-size: 12px;
+    color: #666;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    font-size: 12px;
+    color: #4055ff;
+    width: 100%;
+}
+
+.input-group input::placeholder {
+    color: #4055ff;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #666;
+}
+
+.form-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-options a {
+    color: #666;
+    text-decoration: none;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 22px;
+    margin-top: 48px;
+}
+
+.buttons button {
+    width: 86px;
+    height: 38px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.login-btn {
+    background-color: #4055ff;
+    color: white;
+    border: none;
+    box-shadow: 0 3px 4px #bbb;
+}
+
+.signup-btn {
+    background-color: white;
+    color: #4055ff;
+    border: 1px solid #4055ff;
+}
+
+.social-login {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 55px;
+    font-size: 12px;
+}
+
+.social-login span {
+    color: #666;
+}
+
+.social-login a {
+    color: #4055ff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.right-section {
+    width: 54%;
+    background-color: #f4f4f4;
+    padding: 55px 10%;
+}
+
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 35px;
+}
+
+nav a {
+    color: #666;
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 6px;
+}
+
+nav a.active {
+    border-bottom: 2px solid #4055ff;
+}
+
+.illustration {
+    width: 100%;
+    margin-top: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.illustration img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+        padding: 35px 8%;
+    }
+
+    .logo {
+        margin-bottom: 40px;
+    }
+
+    .right-section {
+        min-height: 400px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .illustration {
+        margin-top: 45px;
+    }
+
+    .social-login {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .login-content h1 {
+        font-size: 22px;
+    }
+
+    .buttons {
+        margin-top: 30px;
+    }
+
+    .social-login {
+        font-size: 11px;
+    }
+}
